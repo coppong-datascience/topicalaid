@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.topicalaid.com/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_podophyllin10%.avif</image:loc>
+      <image:title>10% Podophyllin Tincture 15ml - Flat Warts Treatment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_podophyllin15%.avif</image:loc>
+      <image:title>15% Podophyllin Tincture 15ml - Anogenital Warts Treatment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_podophyllin25%.avif</image:loc>
+      <image:title>25% Podophyllin Tincture 15ml - Anogenital Warts Treatment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_salicylicacid17%.avif</image:loc>
+      <image:title>17% Salicylic Acid Solution 50ml - Common Warts Treatment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_salicylicacid20%.avif</image:loc>
+      <image:title>20% Salicylic Acid Solution 50ml - Stubborn Common Warts Treatment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.topicalaid.com/images/product_salicylicacid40%.avif</image:loc>
+      <image:title>40% Salicylic Acid Solution 50ml - Plantar Warts Treatment</image:title>
+    </image:image>
+  </url>
+</urlset>

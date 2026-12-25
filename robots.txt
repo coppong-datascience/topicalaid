@@ -1,0 +1,11 @@
+# Topical Aid Dermatology Lab - robots.txt
+# https://www.topicalaid.com/
+
+User-agent: *
+Allow: /
+
+# Allow essential rendering assets (CSS, JS, images)
+Allow: /images/
+
+# Sitemap (absolute URL, outside User-agent blocks)
+Sitemap: https://www.topicalaid.com/sitemap.xml
